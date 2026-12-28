@@ -1,0 +1,20 @@
+{
+  "id": "the-foundation",
+  "name": "THE FOUNDATION",
+  "author": "runegunmodloader",
+  "description": "The story after THE UNKNOWN: THE SINGULAR, THE FOUNDATION, SHREDDER, THE FOUNDER, and THE UNDERCROFT.",
+  "version": 1,
+  "repo": "https://github.com/sixhypen6/the-foundation",
+  "glyph": "ᛟ",
+  "color": "#f2b36d",
+  "tags": [
+    "characters",
+    "floors",
+    "story",
+    "gameplay"
+  ],
+  "dependencies": [
+    "custom-floors"
+  ],
+  "coopRequired": true
+}
